@@ -1,26 +1,104 @@
 {
-  "generated_at": "2026-11-30T16:18:33.595898",
+  "generated_at": "2026-12-01T07:21:32.966739",
   "top_stories": [
     {
-      "title": "Apple Reveals Top Podcasts of 2026",
+      "title": "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
       "source": "Variety",
-      "date": "2026-11-30",
-      "url": "https://variety.com/2026/digital/news/apple-podcasts-most-popular-chart-2026-1236960868/"
+      "date": "2026-12-01",
+      "url": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/"
     },
     {
-      "title": "‘Landman’ Season 3 Adds ‘Baywatch’ Alum David Chokachi in Guest Star Role (EXCLUSIVE)",
+      "title": "‘The MAD World of Harvey Kurtzman’ Review: The Master of Irreverence Who Created Mad Magazine, the Graphic Novel and Little Annie Fanny",
       "source": "Variety",
-      "date": "2026-11-30",
-      "url": "https://variety.com/2026/tv/news/landman-season-3-cast-david-chokachi-guest-star-1236960875/"
+      "date": "2026-12-01",
+      "url": "https://variety.com/2026/film/reviews/the-mad-world-of-harvey-kurtzman-review-1236960952/"
     },
     {
-      "title": "David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never Be Aware Of’",
+      "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
       "source": "Variety",
-      "date": "2026-11-30",
-      "url": "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/"
+      "date": "2026-12-01",
+      "url": "https://variety.com/2026/tv/news/bob-iger-book-reveals-employee-relationship-david-lynch-marvel-1236961121/"
     }
   ],
   "new_releases": [
+    {
+      "title": "「第7回映画批評月間」12月から全国4会場を巡回　マルグリット・デュラス監督特集も",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/18/"
+    },
+    {
+      "title": "「幼稚園 WARS」OPテーマはAdo　第1弾PVに楽曲「ビバヤタラメッタ」収録",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/16/"
+    },
+    {
+      "title": "「バンドリ！ ゆめ∞みた」新作アニメが製作決定",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/15/"
+    },
+    {
+      "title": "「ハンガー・ゲーム」前日譚がV2！　「ミート・ザ・ペアレンツ」新作は2位スタート【全米映画ランキング】",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/13/"
+    },
+    {
+      "title": "U-NEXT、12月の新着配信ラインナップを発表　「バックルームズ」「5秒で完全犯罪を生成する方法」などを独占先行配信",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/12/"
+    },
+    {
+      "title": "【映画.com配信アクセスランキング】第1位は「飢餓海峡」、「マジカル・シークレット・ツアー」「近畿地方のある場所について」などが上位にランクイン　今すぐ観られるベスト10を発表",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/11/"
+    },
+    {
+      "title": "アリアナ・グランデ、「ミート・ザ・ペアレンツ」最新作参戦に歓喜「前世でいい事したのかしら」 元FBIの“ハイスペ彼女”役を語る特別映像が到着",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/10/"
+    },
+    {
+      "title": "レオナルド・ディカプリオ、「クリフ・ブース」出演を見送っていた",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/8/"
+    },
+    {
+      "title": "デビッド・フィンチャー、「クリフ・ブース」が最後の監督作になるかも？",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/9/"
+    },
+    {
+      "title": "「インターステラー」「ストレンジャー・シングス」につながる、SFファンタジーの原点「五次元世界のぼうけん」が60年ぶり復刊",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/7/"
+    },
+    {
+      "title": "「ビリーと魔法のはじまり」、100周年後初のオリジナル作品に称賛の声！　本編映像披露＆歴代ディズニーヒロインの入場者プレゼントも決定",
+      "source": "映画.com",
+      "date": "2026-11-30",
+      "url": "https://eiga.com/news/20261201/5/"
+    },
+    {
+      "title": "「ゴジラ－0.0」が4週連続V、世界累計興収では200億円を突破！新作は「君の話」「ワンダンス」「タコピーの原罪」【国内映画ランキング】",
+      "source": "映画.com",
+      "date": "2026-11-30",
+      "url": "https://eiga.com/news/20261201/4/"
+    },
+    {
+      "title": "前田真剣佑「マッシュル」宮世琉弥、原菜乃華、松田元太、河野純喜、猪狩蒼弥、宮野真守ら16人が参戦！最新映像公開",
+      "source": "映画.com",
+      "date": "2026-11-30",
+      "url": "https://eiga.com/news/20261201/1/"
+    },
     {
       "title": "ドゥニ・ビルヌーブ、「デューン」最終章と「アベンジャーズ」の同日公開に落胆",
       "source": "映画.com",
@@ -80,108 +158,6 @@
       "source": "映画.com",
       "date": "2026-11-30",
       "url": "https://eiga.com/news/20261130/13/"
-    },
-    {
-      "title": "永瀬正敏が明かすジム・ジャームッシュの白靴下エピソード　最新作「ファーザー マザー シスター ブラザー」トーク",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/10/"
-    },
-    {
-      "title": "「ゴジラ－0.0」V4、「装甲騎兵ボトムズ」「クリフ・ブース」「君の話」などが上位にアップ【映画.comアクセスランキング】",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/12/"
-    },
-    {
-      "title": "山田裕貴＆Snow Man向井康二が池袋にアッセンブル！「アベンジャーズ　ドゥームズデイ」を熱烈アピール",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/9/"
-    },
-    {
-      "title": "玉城ティナ「最新作は絶対にIMAXで見る」と断言！「デューン 砂の惑星」PART１＆PART２再上映イベント開催",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/11/"
-    },
-    {
-      "title": "B'z、山﨑賢人主演「ゴールデンカムイ 樺太追跡編」主題歌を 書き下ろし　新曲「風ハ刃」が響く特報映像が完成",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/7/"
-    },
-    {
-      "title": "第27回東京フィルメックス、最優秀作品賞はハルビンで暮らす人々描く「嘘の生活」",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/8/"
-    },
-    {
-      "title": "ダニー・ボイル監督、ボンド役を逃したオコンネルを悪役に推す",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/6/"
-    },
-    {
-      "title": "ロバート・パティンソンの007起用を「予言」した「トワイライト」の場面とは？",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/5/"
-    },
-    {
-      "title": "「死亡遊戯で飯を食う。」続編が製作決定　幽鬼を描いたウルトラティザービジュアル公開",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/4/"
-    },
-    {
-      "title": "伝説的女性ボクサーの壮絶な実話を映画化！シドニー・スウィーニー主演「クリスティ　自由へのゴング」27年2月26日公開決定【予告あり】",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261129/11/"
-    },
-    {
-      "title": "川栄李奈主演「わたしたちは無痛恋愛がしたい」1月31日からPrimeVideoで配信　“痛みのない”恋愛、人間関係って本当にあるの？",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261130/3/"
-    },
-    {
-      "title": "綾瀬はるか、三宅唱監督と初タッグ！山形のシングルマザー探偵に「ハート・アンド・ハート」6月公開【特報動画、コメントあり】",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261130/2/"
-    },
-    {
-      "title": "「オーシャンズ14」、監督が明かす課題は豪華キャストの「スケジュール」",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261129/18/"
-    },
-    {
-      "title": "「ようこそ実力至上主義の教室へ」5th Seasonは2部構成、前半は27年放送　ティザービジュアル公開",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261129/17/"
-    },
-    {
-      "title": "「ヒストリエ」ナレーションに森山未來、OP主題歌に「ヨルシカ」　原作漫画の最新話が「アフタヌーン」で2カ月連続掲載",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261129/16/"
-    },
-    {
-      "title": "「ニューヨーク1997」リメイク版、ザック・スナイダー監督に続きロバート・ロドリゲス監督も候補に",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261129/15/"
-    },
-    {
-      "title": "「渡り鳥とカタツムリ」27年夏に放送　会社員と絵本作家が車中泊の旅を満喫",
-      "source": "映画.com",
-      "date": "2026-11-29",
-      "url": "https://eiga.com/news/20261129/14/"
     }
   ],
   "bd_releases": [],
