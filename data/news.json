@@ -1,26 +1,176 @@
 {
-  "generated_at": "2026-12-01T07:21:32.966739",
+  "generated_at": "2026-12-02T05:04:02.662839",
   "top_stories": [
     {
-      "title": "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
+      "title": "Brittany Snow Once Filmed a Sex Scene With an Actor Who ‘Didn’t Believe in Deodorant’: It Was So ‘Challenging’ the ‘Wardrobe Department Had to Get Involved’",
       "source": "Variety",
-      "date": "2026-12-01",
-      "url": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/"
+      "date": "2026-12-02",
+      "url": "https://variety.com/2026/tv/news/brittany-snow-sex-scene-actor-deodorant-1236962899/"
     },
     {
-      "title": "‘The MAD World of Harvey Kurtzman’ Review: The Master of Irreverence Who Created Mad Magazine, the Graphic Novel and Little Annie Fanny",
+      "title": "‘The Gilded Age’ Names Davita Scarlett as Season 5 Co-Showrunner",
       "source": "Variety",
-      "date": "2026-12-01",
-      "url": "https://variety.com/2026/film/reviews/the-mad-world-of-harvey-kurtzman-review-1236960952/"
+      "date": "2026-12-02",
+      "url": "https://variety.com/2026/tv/news/the-gilded-age-davita-scarlett-co-showrunner-season-5-1236962888/"
     },
     {
-      "title": "Bob Iger Book Revelations: His Marvel Movie Critiques, David Lynch’s ‘Twin Peaks’ Resentment and More",
+      "title": "Singapore Minister Bets on Human Touch in ‘Attention Economy,’ Unveils Push for International VFX and Post Work",
       "source": "Variety",
-      "date": "2026-12-01",
-      "url": "https://variety.com/2026/tv/news/bob-iger-book-reveals-employee-relationship-david-lynch-marvel-1236961121/"
+      "date": "2026-12-02",
+      "url": "https://variety.com/2026/tv/markets-festivals/singapore-minister-human-touch-attention-economy-atf-1236962890/"
     }
   ],
   "new_releases": [
+    {
+      "title": "安田章大×のん「平行と垂直」12月28日からNetflixで独占配信決定！自閉スペクトラム症の兄と、支える妹の感動作",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/10/"
+    },
+    {
+      "title": "劇場版「名探偵コナン」30周年記念作品タイトルは「名探偵コナン　ふたりの名探偵（シャーロック）」＆4月16日公開決定！",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/15/"
+    },
+    {
+      "title": "「ハンガー・ゲーム」前日譚がV2！　「ミート・ザ・ペアレンツ」新作は2位スタート【全米映画ランキング】",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/13/"
+    },
+    {
+      "title": "髙橋海人がダンスの繊細な表現で作品に込めた熱い思いを体現！「プリズム」ティザービジュアルのメイキング映像＆場面写真初披露",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/7/"
+    },
+    {
+      "title": "「エピソード9」の5年後―― ライアン・ゴズリング主演「スター・ウォーズ　スターファイター」27年5月に日米同時公開！ 赤いライトセーバーの謎の人物も【ビジュアル＆予告披露】",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/8/"
+    },
+    {
+      "title": "生田斗真、大阪で「ビリーと魔法のはじまり」公開収録イベントに参加！　ファン約1000人にアピール",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/21/"
+    },
+    {
+      "title": "ブラッド・バード監督「スター・ウォーズ」を断った理由を語る",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/12/"
+    },
+    {
+      "title": "ヒュー・ジャックマンが“悪の”ロビン・フッドに…ダークな英雄譚「ロビン・フッドの死」予告＆ポスター",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/9/"
+    },
+    {
+      "title": "予測不能の痛快バイオレンスアクション「NORMAL ノーマル」　キャスト＆スタッフが本作の魅力を語り尽くす特別映像披露",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/6/"
+    },
+    {
+      "title": "【映画.com独占】飯豊まりえが明かす“死因逆算ミステリー”の魅力「神のクイズ」",
+      "source": "映画.com",
+      "date": "2026-12-02",
+      "url": "https://eiga.com/news/20261202/5/"
+    },
+    {
+      "title": "丸山隆平×沢尻エリカ主演「薔薇の鎖」、斉藤和義の主題歌「黒猫のタンバリン」が彩る スペシャルムービーを披露",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261202/4/"
+    },
+    {
+      "title": "坂口健太郎＆松岡茉優、アニメーション「波の鼓動」の吹き替え声優に　サーフカルチャーを背景に恋に落ちた高校生を描く",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261202/3/"
+    },
+    {
+      "title": "西島秀俊×広瀬すず「存在のすべてを」予告＆ポスター公開、主題歌はMrs. GREEN APPLE「Part of me」",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261202/2/"
+    },
+    {
+      "title": "亀山薫、最後の事件　「相棒 season25」年末前後篇スペシャルは12月9日＆16日 2週連続で放送",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261202/1/"
+    },
+    {
+      "title": "「ファブル」第2期、初回放送は「胸騒ぎのクリスマス」　風変わりなクリスマスビジュアル公開",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/29/"
+    },
+    {
+      "title": "アンディ・ガルシア、「ゴッドファーザー」4作目にディカプリオを推していた",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/31/"
+    },
+    {
+      "title": "岡田准一、半年間のピアノ特訓で役作り　松坂桃李は歌唱シーン「事務所NG」？【「SUKIYAKI 上を向いて歩こう」完成披露】",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/28/"
+    },
+    {
+      "title": "ドゥニ・ビルヌーブ監督、「デューン」完結編は「原作とは別もの」",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/25/"
+    },
+    {
+      "title": "「午後のロードショー」30周年イヤーを盛りあげる大塚明夫による番組特別オープニング映像を披露！　番組オリジナルグッズも発売開始",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/24/"
+    },
+    {
+      "title": "第71回「映画の日」中央大会、松竹・大角正氏、「ちいかわ」ナガノ氏、小説家・東野圭吾氏に特別功労章を贈呈",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/26/"
+    },
+    {
+      "title": "互いを求め、寄り添う井筒しま＆東出昌大の姿──「雨のエトランゼ」特別映像公開",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/23/"
+    },
+    {
+      "title": "大橋和也＆前田旺志郎＆櫻井海音、高校にサプライズ登場！生徒の悩みに真剣回答「努力は裏切らない」",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/27/"
+    },
+    {
+      "title": "【第23回マラケシュ映画祭】ジョン・タトゥーロ、モニカ・ベルッチら豪華ゲストずらり　ジェームズ・グレイは「もうカンヌには行かない」と本音ぽろり",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/22/"
+    },
+    {
+      "title": "【12月公開映画：期待度ランキング】「デューン　砂の惑星 PART3」「SUKIYAKI 上を向いて歩こう」を抑えて1位に輝いたのは……",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/20/"
+    },
+    {
+      "title": "人気漫画家・種村有菜、ディズニー・アニメーション最新作「ビリーと魔法のはじまり」スペシャルビジュアルを描き下ろし！　応援コメントを公開",
+      "source": "映画.com",
+      "date": "2026-12-01",
+      "url": "https://eiga.com/news/20261201/19/"
+    },
     {
       "title": "「第7回映画批評月間」12月から全国4会場を巡回　マルグリット・デュラス監督特集も",
       "source": "映画.com",
@@ -32,132 +182,6 @@
       "source": "映画.com",
       "date": "2026-12-01",
       "url": "https://eiga.com/news/20261201/16/"
-    },
-    {
-      "title": "「バンドリ！ ゆめ∞みた」新作アニメが製作決定",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/15/"
-    },
-    {
-      "title": "「ハンガー・ゲーム」前日譚がV2！　「ミート・ザ・ペアレンツ」新作は2位スタート【全米映画ランキング】",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/13/"
-    },
-    {
-      "title": "U-NEXT、12月の新着配信ラインナップを発表　「バックルームズ」「5秒で完全犯罪を生成する方法」などを独占先行配信",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/12/"
-    },
-    {
-      "title": "【映画.com配信アクセスランキング】第1位は「飢餓海峡」、「マジカル・シークレット・ツアー」「近畿地方のある場所について」などが上位にランクイン　今すぐ観られるベスト10を発表",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/11/"
-    },
-    {
-      "title": "アリアナ・グランデ、「ミート・ザ・ペアレンツ」最新作参戦に歓喜「前世でいい事したのかしら」 元FBIの“ハイスペ彼女”役を語る特別映像が到着",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/10/"
-    },
-    {
-      "title": "レオナルド・ディカプリオ、「クリフ・ブース」出演を見送っていた",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/8/"
-    },
-    {
-      "title": "デビッド・フィンチャー、「クリフ・ブース」が最後の監督作になるかも？",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/9/"
-    },
-    {
-      "title": "「インターステラー」「ストレンジャー・シングス」につながる、SFファンタジーの原点「五次元世界のぼうけん」が60年ぶり復刊",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/7/"
-    },
-    {
-      "title": "「ビリーと魔法のはじまり」、100周年後初のオリジナル作品に称賛の声！　本編映像披露＆歴代ディズニーヒロインの入場者プレゼントも決定",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261201/5/"
-    },
-    {
-      "title": "「ゴジラ－0.0」が4週連続V、世界累計興収では200億円を突破！新作は「君の話」「ワンダンス」「タコピーの原罪」【国内映画ランキング】",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261201/4/"
-    },
-    {
-      "title": "前田真剣佑「マッシュル」宮世琉弥、原菜乃華、松田元太、河野純喜、猪狩蒼弥、宮野真守ら16人が参戦！最新映像公開",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261201/1/"
-    },
-    {
-      "title": "ドゥニ・ビルヌーブ、「デューン」最終章と「アベンジャーズ」の同日公開に落胆",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/26/"
-    },
-    {
-      "title": "「ハンガー・ゲーム」プロデューサー、完結編を2部作にしたことを悔やむ",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/20/"
-    },
-    {
-      "title": "内山昂輝、寿美菜子の印象は「フールナイト」の現場を照らす「太陽みたいな人」　プライベートにも興味津々？",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/34/"
-    },
-    {
-      "title": "スティッチの新たなライバル登場！「リロ＆スクラッチ」本編映像＆場面写真公開",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/19/"
-    },
-    {
-      "title": "Netflixが「ヱヴァンゲリヲン新劇場版」シリーズ全4作品を12月18日から世界配信！　TV シリーズと劇場版の全アニメ作品が視聴可能に",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/17/"
-    },
-    {
-      "title": "「&TEAM 」JO、映画初主演作「ワンダンス」で殻を破った瞬間を告白！ MAZZEL RANは恩師・SKY-HIへの想いを語る",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/25/"
-    },
-    {
-      "title": "国内4週連続1位！「ゴジラ－0.0」、北米は前作超えで外国語実写映画の歴代ランキング2位＆世界累計興収200億円突破",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/29/"
-    },
-    {
-      "title": "スジ×イ・ジヌク「恋のあと、午前7時の朝食会」日本公開決定！ ティザービジュアル＆特報映像が完成",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/15/"
-    },
-    {
-      "title": "96歳のクリント・イーストウッド監督の近況は？　子どもたちは「もう休んで」",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/18/"
-    },
-    {
-      "title": "丸山隆平×沢尻エリカ主演「薔薇の鎖」　“全員銃所持”の敵に追い詰められる新場面写真を披露",
-      "source": "映画.com",
-      "date": "2026-11-30",
-      "url": "https://eiga.com/news/20261130/13/"
     }
   ],
   "bd_releases": [],
