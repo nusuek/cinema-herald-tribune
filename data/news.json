@@ -1,26 +1,104 @@
 {
-  "generated_at": "2026-12-07T09:07:26.008747",
+  "generated_at": "2026-12-07T23:25:13.605281",
   "top_stories": [
     {
-      "title": "Tokyo Grand Prix Winner ‘Sister Brother Manhole Cover’ Lands Japan, India and Brazil Deals for Coccinelle Film Sales (EXCLUSIVE)",
+      "title": "‘The Ring’ Child Actor Became a Lawyer Who Questioned Jensen Huang During 12-Hour Nvidia Congressional Hearing",
       "source": "Variety",
       "date": "2026-12-07",
-      "url": "https://variety.com/2026/film/news/sister-brother-manhole-cover-japan-india-brazil-deals-1236967488/"
+      "url": "https://variety.com/2026/film/news/the-room-child-star-nvidia-ceo-jensen-huang-hearing-1236968281/"
     },
     {
-      "title": "Anjali Patil’s Anahat Films Follows Busan Winner ‘Selvi’ With Sci-Fi, Crime Thriller and Documentaries (EXCLUSIVE)",
+      "title": "EJAE on Her ‘Magical’ Year, From Grammy and Oscar Wins to Her New Single ‘Christmas in New York’",
       "source": "Variety",
       "date": "2026-12-07",
-      "url": "https://variety.com/2026/film/news/anjali-patil-anahat-films-new-slate-1236967483/"
+      "url": "https://variety.com/2026/music/news/ejae-christmas-in-new-york-single-1236968150/"
     },
     {
-      "title": "Korea Box Office: Mystery Thriller ‘White Blast’ Crosses One Million Admissions to Hold Top Spot Over ‘Crayon Shin-chan’",
+      "title": "How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’",
       "source": "Variety",
       "date": "2026-12-07",
-      "url": "https://variety.com/2026/film/box-office/korea-box-office-white-blast-crayon-shin-chan-1236967464/"
+      "url": "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/"
     }
   ],
   "new_releases": [
+    {
+      "title": "福原遥×本田響矢で「100回のさよならと、101回の愛してる。」映画化！　織田友理子氏の実話を廣木隆一監督がメガホン【特報映像完成】",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261208/3/"
+    },
+    {
+      "title": "永瀬莉子、Aぇ! Group・末澤誠也主演「奇妙な家」にヒロイン役で出演！「一緒に謎を解決していくような感覚で楽しんで」",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261208/2/"
+    },
+    {
+      "title": "「スーパーマン」俳優、DC新体制での続投について心境を吐露",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/24/"
+    },
+    {
+      "title": "「アベンジャーズ　ドゥームズデイ」で故チャドウィック・ボーズマンさんを追悼",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/23/"
+    },
+    {
+      "title": "香取慎吾、井ノ原快彦と熱いハグ！「いろいろな話をした」「ご褒美もらえた」【「高校生家族」プレミアイベント】",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/28/"
+    },
+    {
+      "title": "人気シリーズ完結作「スパイダーマン　ビヨンド・ザ・スパイダーバース」予告編を全世界一斉披露！",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/27/"
+    },
+    {
+      "title": "7年ぶり芸能界復帰の林未珠、壮絶な実体験から生まれた主演映画「むしろお母さんに見に来てほしい」",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/26/"
+    },
+    {
+      "title": "ディズニー最新作「ビリーと魔法のはじまり」が洋画No.1ヒットスタート！",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/21/"
+    },
+    {
+      "title": "「急に具合が悪くなる」濱口竜介監督、ロサンゼルス映画批評家協会賞の監督賞を受賞",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/22/"
+    },
+    {
+      "title": "永作博美＆大九明子監督「あきらめません！」ロケ地・石川県小松市へ凱旋！「おかえりなさい！」の歓声に笑顔",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/25/"
+    },
+    {
+      "title": "「VIVANT」が歴代1位の興収で初登場V！　新作は2位「ビリーと魔法のはじまり」、5位「お姉ちゃんの翠くん」【国内映画ランキング】",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/20/"
+    },
+    {
+      "title": "社会が敷いたレールを外れ、荒野へ旅立つ――ショーン・ペン監督作「イントゥ・ザ・ワイルド」製作20周年記念上映決定",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/18/"
+    },
+    {
+      "title": "「救命病棟24時」第6シリーズ、世界配信決定！　12/22からディズニープラスで",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261207/19/"
+    },
     {
       "title": "「エスパー魔美」再アニメ化、27年秋にNHKで放送　制作はマッドハウス",
       "source": "映画.com",
@@ -104,78 +182,6 @@
       "source": "映画.com",
       "date": "2026-12-06",
       "url": "https://eiga.com/news/20261207/2/"
-    },
-    {
-      "title": "「宇宙戦艦ヤマト」リメイクシリーズ最新作「完結編ゼロ 無限航路」製作決定　総監督に福井晴敏　特報映像が公開",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/13/"
-    },
-    {
-      "title": "「モンスト」TVアニメ最新作「メラ×デス」に石川界人、若山詩音ら出演　OP主題歌は星街すいせい×TAKU INOUE「ミドグラ」",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/12/"
-    },
-    {
-      "title": "【入場特典リスト 12月最新版】「ビリーと魔法のはじまり」特典はディズニーヒロイン大集結　「映画ちいかわ」ごきげんセイレーン再配布",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/11/"
-    },
-    {
-      "title": "亡くなったマイケル・ケインさんとパトリック・スチュワートさん、過去に“同じ役”を演じた意外な共通点",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/9/"
-    },
-    {
-      "title": "「ちびまる子ちゃん」12月6日～27年1月放送回は「さくらももこ原作まつり」　最終日は1時間SP",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/8/"
-    },
-    {
-      "title": "第71回「映画の日」中央大会、松竹・大角正氏、「ちいかわ」ナガノ氏、小説家・東野圭吾氏に特別功労章を贈呈",
-      "source": "映画.com",
-      "date": "2026-12-01",
-      "url": "https://eiga.com/news/20261201/26/"
-    },
-    {
-      "title": "30年越しの幻の企画「レイ・ガン」に、ブラッド・バードの原点を見た【ハリウッドコラムvol.377】",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/7/"
-    },
-    {
-      "title": "ビンス・ボーン主演「バッド・モンキー」、シーズン3が決定",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/6/"
-    },
-    {
-      "title": "J・J・エイブラムス、マジシャンの聖地「マジックキャッスル」を映画化",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/5/"
-    },
-    {
-      "title": "エマ・ワトソン、「ハリー・ポッター」シリーズのクリス・コロンバス監督のために表舞台へ",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/4/"
-    },
-    {
-      "title": "「PROJECT R.E.D」第3弾は料理×刀剣！　 新時代のクッキングヒーローが爆誕「鉄火ノ超理人　メシアガレイド」放送決定",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261206/3/"
-    },
-    {
-      "title": "大豆田、タイザン5、大鳥雄介の「少年ジャンプ＋」読み切り漫画3作をProduction I.Gなどがアニメ化　オムニバス映画「ジャンプ＋SHORTS」27年公開",
-      "source": "映画.com",
-      "date": "2026-12-05",
-      "url": "https://eiga.com/news/20261206/2/"
     }
   ],
   "bd_releases": [],
