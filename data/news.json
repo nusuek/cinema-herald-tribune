@@ -1,31 +1,103 @@
 {
-  "generated_at": "2026-12-07T23:25:13.605281",
+  "generated_at": "2026-12-08T08:46:05.035262",
   "top_stories": [
     {
-      "title": "‘The Ring’ Child Actor Became a Lawyer Who Questioned Jensen Huang During 12-Hour Nvidia Congressional Hearing",
+      "title": "George Miller Quits as Australian Film Institute Patron, Plans Rival Awards Body",
       "source": "Variety",
-      "date": "2026-12-07",
-      "url": "https://variety.com/2026/film/news/the-room-child-star-nvidia-ceo-jensen-huang-hearing-1236968281/"
+      "date": "2026-12-08",
+      "url": "https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/"
     },
     {
-      "title": "EJAE on Her ‘Magical’ Year, From Grammy and Oscar Wins to Her New Single ‘Christmas in New York’",
+      "title": "NewJeans to Return as Duo of Haerin and Hyein as Minji Turns to Acting, Hanni Goes Solo",
       "source": "Variety",
-      "date": "2026-12-07",
-      "url": "https://variety.com/2026/music/news/ejae-christmas-in-new-york-single-1236968150/"
+      "date": "2026-12-08",
+      "url": "https://variety.com/2026/music/news/newjeans-returns-haerin-hyein-duo-minji-act-hanni-solo-1236968521/"
     },
     {
-      "title": "How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’",
+      "title": "Jon Stewart Slams Nvidia CEO Jensen Huang and Performs ‘Oppenheimer’-Inspired AI Monologue: It May ‘Destroy the World,’ But We ‘Have Quarterly Earnings Reports to Think About’",
       "source": "Variety",
-      "date": "2026-12-07",
-      "url": "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/"
+      "date": "2026-12-08",
+      "url": "https://variety.com/2026/tv/news/jon-stewart-daily-show-jensen-huang-nvidia-oppenheimer-1236968472/"
     }
   ],
   "new_releases": [
+    {
+      "title": "スタローン、ゴールデングローブ賞の生涯功労賞に",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/14/"
+    },
+    {
+      "title": "「ジョン・ウィック」×「Mr.ノーバディ」のチームによる「NORMAL ノーマル」　“普通”の保安官VS凶器だらけの金物屋の店主のバトルを捉えた本編映像",
+      "source": "映画.com",
+      "date": "2026-12-05",
+      "url": "https://eiga.com/news/20261205/5/"
+    },
+    {
+      "title": "マーティン・マクドナー監督「ワイルド・ホース・ナイン」第84回ゴールデングローブ賞主要5部門でノミネート！",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/12/"
+    },
+    {
+      "title": "名探偵役を演じてきた声優・山口勝平が、丸山隆平×沢尻エリカの「薔薇の鎖」を推理する特別予告映像",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/13/"
+    },
+    {
+      "title": "幸福のシナリオが狂い始める――緊迫の48時間　チャン・チェン主演「lucky lu ラッキー・ルー」27年2月公開",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/11/"
+    },
+    {
+      "title": "リリー・コリンズのオードリー・ヘプバーン映画、監督が決定",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/10/"
+    },
+    {
+      "title": "7年ぶりの「深夜食堂」変わったこと、そして変わらなかったこと――“めしや”の尊さを感じる撮影現場レポート",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/9/"
+    },
+    {
+      "title": "英・映画雑誌が2026年ベスト映画を発表　「急に具合が悪くなる」が選出",
+      "source": "映画.com",
+      "date": "2026-12-04",
+      "url": "https://eiga.com/news/20261204/12/"
+    },
+    {
+      "title": "「10日間で男を上手にフル方法」続編、ケイト・ハドソンが進行中と明かす",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/7/"
+    },
+    {
+      "title": "【映画.com配信アクセスランキング】第1位は「VIVANT」、「ピース オブ ケイク」「晩春」などが上位にランクイン　今すぐ観られるベスト10を発表",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/6/"
+    },
+    {
+      "title": "「ハンガー・ゲーム」前日譚が3週連続首位！　「スパイダーマン」再上映で5位にランクイン【全米映画ランキング】",
+      "source": "映画.com",
+      "date": "2026-12-08",
+      "url": "https://eiga.com/news/20261208/5/"
+    },
     {
       "title": "福原遥×本田響矢で「100回のさよならと、101回の愛してる。」映画化！　織田友理子氏の実話を廣木隆一監督がメガホン【特報映像完成】",
       "source": "映画.com",
       "date": "2026-12-07",
       "url": "https://eiga.com/news/20261208/3/"
+    },
+    {
+      "title": "「ゴジラ－0.0」ワシントンD.C.映画批評家協会賞で音響デザイン／編集賞を受賞！",
+      "source": "映画.com",
+      "date": "2026-12-07",
+      "url": "https://eiga.com/news/20261208/4/"
     },
     {
       "title": "永瀬莉子、Aぇ! Group・末澤誠也主演「奇妙な家」にヒロイン役で出演！「一緒に謎を解決していくような感覚で楽しんで」",
@@ -110,78 +182,6 @@
       "source": "映画.com",
       "date": "2026-12-07",
       "url": "https://eiga.com/news/20261207/16/"
-    },
-    {
-      "title": "丸山隆平×沢尻エリカ×音楽・主題歌を担当した斉藤和義が語り合う「薔薇の鎖」スペシャル鼎談映像",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/12/"
-    },
-    {
-      "title": "イルカが酸素ボンベを背負い銃を撃つ…伝説のイラストがパニックSFに！河崎実監督「イルカがせめてきたぞっ」1月8日公開",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/15/"
-    },
-    {
-      "title": "映画「VIVANT」興収初日19億円、3日間58億円を記録！　日本で公開された映画史上“歴代No.1”を樹立",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/14/"
-    },
-    {
-      "title": "「装甲騎兵ボトムズ　灰色の魔女」が首位浮上、「VIVANT」「ワンダンス」「ハウスメイド」などが上位にアップ【映画.comアクセスランキング】",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/11/"
-    },
-    {
-      "title": "ジュリア・ロバーツ×エディ・レッドメイン共演のサスペンス「沈黙のパニック」27年4月公開　捜査官と獄中のハッカーがサイバーテロの黒幕を追う",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/9/"
-    },
-    {
-      "title": "黒澤明監督、自ら台詞を読み演出していた！「トラ・トラ・トラ！」の撮影現場の音声を聴くイベント開催",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/8/"
-    },
-    {
-      "title": "「オデュッセイア」「クリフ・ブース」など、AFIが年間トップ10を発表",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/7/"
-    },
-    {
-      "title": "ティム・バートンが都内の能楽堂で語った名作「シザーハンズ」のこと",
-      "source": "映画.com",
-      "date": "2026-12-07",
-      "url": "https://eiga.com/news/20261207/6/"
-    },
-    {
-      "title": "「ちいかわ」NHK紅白歌合戦スペシャルステージが決定　キャラクターが集合し、映画の楽曲を披露",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261207/5/"
-    },
-    {
-      "title": "森崎ウィン、岸井ゆきの、森永悠希ら新キャストが参戦「超高速！参勤交代　フルスロットル」予告編完成",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261207/4/"
-    },
-    {
-      "title": "「THE ONE PIECE」中井和哉、岡村明美、山口勝平、平田広明らが続投　カバジ役に畠中祐　本予告＆新キーアート公開",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261207/3/"
-    },
-    {
-      "title": "「アベンジャーズ　エンドゲーム」12月29日に地上波初放送！【最新作「ドゥームズデイ」公開記念】",
-      "source": "映画.com",
-      "date": "2026-12-06",
-      "url": "https://eiga.com/news/20261207/2/"
     }
   ],
   "bd_releases": [],
