@@ -1,26 +1,128 @@
 {
-  "generated_at": "2026-12-09T19:30:26.311443",
+  "generated_at": "2026-12-10T08:37:10.332835",
   "top_stories": [
     {
-      "title": "Daisy Jelley Joins Madison Bailey in Neo-Noir Thriller ‘SoCal’ (EXCLUSIVE)",
+      "title": "‘Makkal Kaavalan’ Star Manikandan Speaks Out as India’s Censor Board Restores Ambedkar Name: ‘A Reflection of the Casteism That Prevails in Society’  (EXCLUSIVE)",
       "source": "Variety",
-      "date": "2026-12-09",
-      "url": "https://variety.com/2026/film/news/daisy-jelley-madison-bailey-neo-noir-thriller-socal-1236969750/"
+      "date": "2026-12-10",
+      "url": "https://variety.com/2026/film/news/makkal-kaavalan-star-india-censor-board-restoring-ambedkar-name-1236971080/"
     },
     {
-      "title": "BTS’s Suga Releases Special-Edition Loop Earplugs",
+      "title": "‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment",
       "source": "Variety",
-      "date": "2026-12-09",
-      "url": "https://variety.com/2026/shopping/news/bts-suga-loop-switch-earplugs-shop-online-1236970322/"
+      "date": "2026-12-10",
+      "url": "https://variety.com/2026/tv/reviews/the-murder-of-jonbenet-ramsey-review-netflix-1236970424/"
     },
     {
-      "title": "UFC CEO Dana White Called Barack Obama and Got a ‘Presidential Slapping’ After Fighter Said ‘Michelle Obama Is a Man’",
+      "title": "Ranbir Kapoor, Vicky Kaushal Become Romantic Rivals Over Alia Bhatt in Sanjay Leela Bhansali’s Spectacular ‘Love & War’ Trailer (EXCLUSIVE)",
       "source": "Variety",
-      "date": "2026-12-09",
-      "url": "https://variety.com/2026/digital/news/ufc-dana-white-president-obama-reaction-michelle-obama-man-1236970308/"
+      "date": "2026-12-10",
+      "url": "https://variety.com/2026/film/news/ranbir-kapoor-alia-bhatt-vicky-kaushal-sanjay-leela-bhansali-love-and-war-trailer-1236971065/"
     }
   ],
   "new_releases": [
+    {
+      "title": "ユーモア溢れる奇想天外な世界観！「プティ・カンカン」ブリュノ・デュモン特集上映2月開催",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/15/"
+    },
+    {
+      "title": "そのビデオテープは絶対に再生してはいけない――ショッキング映像が多数「マン・ファインズ・ビデオテープ」3月12日公開",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/16/"
+    },
+    {
+      "title": "武田玲奈、剛力彩芽を地獄に突き落とす“最恐の毒妹”に！「逆襲シンデレラ」中山優馬、小沢真珠、森崎ウィンら新キャスト発表",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/17/"
+    },
+    {
+      "title": "イライジャ・ウッド、新「ロード・オブ・ザ・リング」は「ゴラムの心の奥に踏み込む物語」",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/14/"
+    },
+    {
+      "title": "「TikTokトレンド大賞2026」エンタメ部門賞（作品）に「映画ちいかわ」　大賞には選ばれたのはモナキ",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/13/"
+    },
+    {
+      "title": "劇場総集編「タコピーの原罪」高校生に成長したしずかたちを描いたメインビジュアル第2弾公開　応援上映が決定",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/12/"
+    },
+    {
+      "title": "“この瞬間を、生涯待ち望んでいた”とジェニファー・ロペス「蜘蛛女のキス」インタビュー＆場面写真公開",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/10/"
+    },
+    {
+      "title": "若き日のスタローンになり切り！「アイ・プレイ・ロッキー」場面写真公開",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/11/"
+    },
+    {
+      "title": "セバスチャン・スタン、自身のキャリアで最も大変だった撮影は？",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/9/"
+    },
+    {
+      "title": "「デューン 砂の惑星 PART3」狂気VS狂気を描く特別予告完成！",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/8/"
+    },
+    {
+      "title": "A24の企業価値が8000億円に",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/7/"
+    },
+    {
+      "title": "「機動戦士ガンダムSEED FREEDOM」12月29日にノーカット地上波初放送！ 500カット以上をアップデートした映像でオンエア",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/21/"
+    },
+    {
+      "title": "「ポケモン　ワイルドカード」27年夏公開、特報第2弾披露　舞台は福岡・博多、現実世界を舞台にした物語が展開",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/6/"
+    },
+    {
+      "title": "「劇場版　薬屋のひとりごと」カフェが12月11日から期間限定オープン　食を通じて映画の世界観を体感",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/5/"
+    },
+    {
+      "title": "宇宙船内、異星人ロッキーの造形プロセスなどファン必見　「プロジェクト・ヘイル・メアリー」FYCサイトでメイキング公開",
+      "source": "映画.com",
+      "date": "2026-12-10",
+      "url": "https://eiga.com/news/20261210/4/"
+    },
+    {
+      "title": "演技未経験の新人・伊部丹子が主演！　「こちらあみ子」森井勇佑監督×「映画　聲の形」吉田玲子脚本　「杉森くんを殺すには」27年5月公開決定【特報あり】",
+      "source": "映画.com",
+      "date": "2026-12-09",
+      "url": "https://eiga.com/news/20261210/3/"
+    },
+    {
+      "title": "永野芽郁主演「僕の狂ったフェミ彼女」の貴重なメイキングカット一挙公開！ 木戸大聖の現場バースデーカットも",
+      "source": "映画.com",
+      "date": "2026-12-09",
+      "url": "https://eiga.com/news/20261210/2/"
+    },
     {
       "title": "NHKの文芸エンタメショー「1分小説」で神谷浩史と上田麗奈が朗読を担当　12月10日放送",
       "source": "映画.com",
@@ -92,102 +194,6 @@
       "source": "映画.com",
       "date": "2026-12-09",
       "url": "https://eiga.com/news/20261209/14/"
-    },
-    {
-      "title": "スティッチ23年ぶりの劇場公開アニメーション「リロ＆スクラッチ」　“鬼ごっこ”を捉えた本編映像を披露",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/24/"
-    },
-    {
-      "title": "松下洸平「デューン」完結編の没入体験に呆然「きっとこの先、この経験は二度とできない」",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/26/"
-    },
-    {
-      "title": "ゲイである彼は突然、10歳の息子の存在を知らされる――「CLUB KID（原題）」第84回ゴールデングローブ賞作品賞にノミネート",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/13/"
-    },
-    {
-      "title": "お仕事アニメの金字塔「SHIROBAKO」実写映画化決定！　P.A.WORKSが完全監修、横手美智子が脚本を担当",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/12/"
-    },
-    {
-      "title": "「ロッキー」誕生秘話を描く「アイ・プレイ・ロッキー 伝説のはじまり」第84回ゴールデン・グローブ賞主要2部門にノミネート！",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/11/"
-    },
-    {
-      "title": "濱口竜介監督「急に具合が悪くなる」、ゴールデングローブ賞で5部門の候補に",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/20/"
-    },
-    {
-      "title": "溝端淳平＆筒井俊旭が名古屋で“アッセンブル”！　栄の街が“ドクター・ドゥーム”にライトアップ",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/18/"
-    },
-    {
-      "title": "⽥舎でひとり暮らしを続ける90歳女性を映す「アガサのこよみ」本予告編",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/6/"
-    },
-    {
-      "title": "僕は君に会いたい――松村北斗「まだ見ぬ君へ」特別映像、堀田真由と作品への思い語る",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/5/"
-    },
-    {
-      "title": "シュワちゃん、約7年ぶりの来日に「アイル・ビー・バック！」　クリスマスの願いは「すべての戦争とすべての病を“ターミネート”したい」",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/17/"
-    },
-    {
-      "title": "「モンスター・ヴァース」シリーズ最新作「ゴジラxコング　スーパーノヴァ」27年3月26日公開決定！　特別映像と北米ビジュアルを披露",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/16/"
-    },
-    {
-      "title": "来年80歳、“パンクのゴッドファーザー”の現在進行形「イギー・ポップ　死ぬほど生きろ」3月6日公開",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/7/"
-    },
-    {
-      "title": "ナメてた相手が最強だった系最新作「NORMAL ノーマル」　共演者とスタッフが主演のボブ・オデンカークの凄みを語り尽くす特別映像",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/2/"
-    },
-    {
-      "title": "「映画ドラえもん のび太の蒸気時間車」back numberの書き下ろし主題歌「ハートの奥まで探してよ」に乗せた最新予告映像が到着",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/9/"
-    },
-    {
-      "title": "豪華20組が共演！爆笑ネタ×本音トーク「ザ・コメデュアル3」 ディズニープラスで12月30日独占配信決定",
-      "source": "映画.com",
-      "date": "2026-12-09",
-      "url": "https://eiga.com/news/20261209/10/"
-    },
-    {
-      "title": "丸山隆平と沢尻エリカが手錠を武器に大暴れ！　ふたりの素顔が垣間見られる「薔薇の鎖」スペシャルフィーチャレット映像を披露",
-      "source": "映画.com",
-      "date": "2026-12-08",
-      "url": "https://eiga.com/news/20261209/3/"
     }
   ],
   "bd_releases": [],
