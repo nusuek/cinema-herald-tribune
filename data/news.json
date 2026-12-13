@@ -1,26 +1,92 @@
 {
-  "generated_at": "2026-12-12T09:57:45.794140",
+  "generated_at": "2026-12-13T01:43:49.954641",
   "top_stories": [
     {
-      "title": "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
+      "title": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story",
       "source": "Variety",
-      "date": "2026-12-12",
-      "url": "https://variety.com/2026/film/global/france-lumiere-awards-la-gradiva-de-gaulle-lead-nominations-1236973074/"
+      "date": "2026-12-13",
+      "url": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/"
     },
     {
-      "title": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
+      "title": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
       "source": "Variety",
-      "date": "2026-12-12",
-      "url": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/"
+      "date": "2026-12-13",
+      "url": "https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/"
     },
     {
-      "title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
+      "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
       "source": "Variety",
       "date": "2026-12-12",
-      "url": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/"
+      "url": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/"
     }
   ],
   "new_releases": [
+    {
+      "title": "名探偵コナン×ケンミンSHOW極、コラボ特番が12月17日放送　群馬と長野の県民性比較、青山剛昌プレゼンツ企画など",
+      "source": "映画.com",
+      "date": "2026-12-13",
+      "url": "https://eiga.com/news/20261213/5/"
+    },
+    {
+      "title": "米国の図書館の無料配信、今年いちばん観られた映画は「サンキュー、チャック」",
+      "source": "映画.com",
+      "date": "2026-12-13",
+      "url": "https://eiga.com/news/20261213/4/"
+    },
+    {
+      "title": "「ジョジョの奇妙な冒険」アニメ15周年ティザーPV公開　特設サイトもオープン",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261213/3/"
+    },
+    {
+      "title": "Aぇ! group・小島健、 片腕で血だらけのバケツを持った謎の男役　「DYS CASCADE」に参戦！杉本哲太も出演",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261213/2/"
+    },
+    {
+      "title": "ジョン・シナ、日本で初ラーメンを堪能！メリッサ・ベノイストは初来日に笑顔【東京コミコン2026】",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261213/1/"
+    },
+    {
+      "title": "ロン・ハワード＆ジェレミー・レナー、映画・テレビ製作の税優遇措置の審議会に出席へ",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261212/22/"
+    },
+    {
+      "title": "山田杏奈、憧れのヒーローは「ふたりはプリキュア」のキュアホワイト！ 唐田えりかはハウル愛を告白【東京コミコン2026】",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261212/21/"
+    },
+    {
+      "title": "山田孝之、1万4000人参加の公開オーディションでメインキャスト3名発表　横浜流星、仲野太賀、寺島しのぶから激励の言葉",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261212/20/"
+    },
+    {
+      "title": "「くくルプ」27年放送　99回断罪されたループ令嬢役に長谷川育美、冷血殿下役に浦和希",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261212/19/"
+    },
+    {
+      "title": "フィリップ・ンがサプライズ乱入！谷垣健治×園村健介の「フュリアス」に太鼓判、岩永丞威を絶賛【東京コミコン2026】",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261212/18/"
+    },
+    {
+      "title": "サウジアラビアの年間興行収入、初の10億リヤル突破",
+      "source": "映画.com",
+      "date": "2026-12-12",
+      "url": "https://eiga.com/news/20261212/17/"
+    },
     {
       "title": "なにわ男子・大橋和也主演「人生を変えたコント」せいや監修のコント劇舞台裏が明らかに！　インタビュー映像公開",
       "source": "映画.com",
@@ -122,60 +188,6 @@
       "source": "映画.com",
       "date": "2026-12-11",
       "url": "https://eiga.com/news/20261211/31/"
-    },
-    {
-      "title": "A24が新たに仕掛ける心理サスペンス「ザ・スポット」　クレア・デインズ＆ユアン・マクレガー共演作、27年1月13日から独占配信",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/29/"
-    },
-    {
-      "title": "マーク・ラファロ×クラーク・グレッグ×ポム・クレメンティエフ、マーベル俳優としての矜持を語る【東京コミコン2026】",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/28/"
-    },
-    {
-      "title": "井ノ原快彦主演「地検のS」に早見あかり、小関裕太、正名僕蔵ら出演！静かで強烈な圧を放つキービジュアルも公開",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/23/"
-    },
-    {
-      "title": "生賴範義作「帝都物語」魔人・加藤保憲イラスト原画が35年ぶりに“発見”――関智一、圧倒的迫力に大興奮【東京コミコン2026】",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/21/"
-    },
-    {
-      "title": "金ローで年明け1月8日「天空の城ラピュタ」、15日「コクリコ坂から」をノーカット放送　2週連続スタジオジブリ名作をお届け",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/19/"
-    },
-    {
-      "title": "大泉洋が思いを馳せる「もしかしたらあったかもしれない人生」について【「BYE BYE LOVE 探偵はBARにいる」動画インタビュー】",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/22/"
-    },
-    {
-      "title": "デンゼル・ワシントン×マッカリー監督作、ジェフリー・ディーン・モーガン",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/17/"
-    },
-    {
-      "title": "塚本晋也監督「ネルソンさん、あなたは人を殺しましたか？」12月25日からNetflix独占配信",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/14/"
-    },
-    {
-      "title": "10周年の「東京コミコン」開幕！　豪華スター結集し鏡開き「よいしょ、よいしょ、よいしょ！」",
-      "source": "映画.com",
-      "date": "2026-12-11",
-      "url": "https://eiga.com/news/20261211/20/"
     }
   ],
   "bd_releases": [],
