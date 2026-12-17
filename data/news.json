@@ -1,26 +1,80 @@
 {
-  "generated_at": "2026-12-17T01:09:19.039972",
+  "generated_at": "2026-12-17T07:50:39.941035",
   "top_stories": [
     {
-      "title": "Howard Stanton Ex, Former Movie Gaffer, Dies at 95",
+      "title": "Kore-eda Hirokazu, Imanaka Kohei and Sunada Mami Go Behind Arashi’s Farewell Tour in Prime Video Documentary: ‘A Truly Precious Opportunity’ (EXCLUSIVE)",
       "source": "Variety",
       "date": "2026-12-17",
-      "url": "https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200/"
+      "url": "https://variety.com/2026/tv/news/kore-eda-hirokazu-arashi-farewell-doc-1236977698/"
     },
     {
-      "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’",
+      "title": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
       "source": "Variety",
       "date": "2026-12-17",
-      "url": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/"
+      "url": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/"
     },
     {
-      "title": "Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection",
+      "title": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
       "source": "Variety",
       "date": "2026-12-17",
-      "url": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/"
+      "url": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/"
     }
   ],
   "new_releases": [
+    {
+      "title": "日本の音楽文化を再発掘するプロジェクト「日活フィルム・アーカイブ　映画の音楽 音楽と映画」始動！",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/17/"
+    },
+    {
+      "title": "新海誠監督 5年ぶりの最新作「窓」2027年公開！ヒロイン役は稲垣来泉",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/16/"
+    },
+    {
+      "title": "「アバター」のジェームズ・キャメロン監督、ディズニーとの不仲説を否定",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/14/"
+    },
+    {
+      "title": "【明日公開】「人生を変えたコント」主演：大橋和也×原作者：せいや×主題歌：菅田将暉が、映画と主題歌について語り合う鼎談を公開　最終版予告も披露",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/10/"
+    },
+    {
+      "title": "西島秀俊主演、瀬々敬久監督「存在のすべてを」第56回ロッテルダム国際映画祭コンペ部門出品決定！【コメントあり】",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/9/"
+    },
+    {
+      "title": "アフリカ神話の魂が宿る、荘厳な叙事詩ファンタジー「オリシャ戦記」2月5日公開【動画あり】",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/7/"
+    },
+    {
+      "title": "チ・チャンウク＆今田美桜主演「メリーベリーラブ」感動のクランクアップやNGシーンを収めたメイキング映像が公開！",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/26/"
+    },
+    {
+      "title": "スタローン本人も「彼以上の人物は見つからない」と太鼓判！ 名作「ロッキー」誕生秘話描く「アイ・プレイ・ロッキー 伝説のはじまり」本予告＆ビジュアル到着",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/8/"
+    },
+    {
+      "title": "「若おかみは小学生！」高坂希太郎監督が初のオリジナル長編に挑戦　制作現場に迫る特別映像とイメージビジュアルが公開",
+      "source": "映画.com",
+      "date": "2026-12-17",
+      "url": "https://eiga.com/news/20261217/2/"
+    },
     {
       "title": "Netflixシリーズ「国民クイズ」本日配信！　山田孝之が強烈なインパクトを放つ日の丸アート＆第1話冒頭OP映像披露",
       "source": "映画.com",
@@ -128,72 +182,6 @@
       "source": "映画.com",
       "date": "2026-12-16",
       "url": "https://eiga.com/news/20261216/10/"
-    },
-    {
-      "title": "「ゴジラ－0.0」第2弾入場者プレゼントは、VFXチーム・白組が描き下ろした「GvsKGアートボード」貴重なメイキングムービーも公開！",
-      "source": "映画.com",
-      "date": "2026-12-16",
-      "url": "https://eiga.com/news/20261216/9/"
-    },
-    {
-      "title": "髙橋海人、映画初主演作「プリズム」ロッテルダム国際映画祭に正式出品！ノーラン監督ら数多の名匠を輩出した世界有数の国際映画祭",
-      "source": "映画.com",
-      "date": "2026-12-16",
-      "url": "https://eiga.com/news/20261216/23/"
-    },
-    {
-      "title": "大泉洋主演「BYE BYE LOVE 探偵はBARにいる」松田龍平、鈴木京香、蒔田彩珠、中村倫也らのキャラクターPV＆ポスター一挙解禁！",
-      "source": "映画.com",
-      "date": "2026-12-16",
-      "url": "https://eiga.com/news/20261216/7/"
-    },
-    {
-      "title": "山田裕貴も憧れの舞台に興奮MAX！　「アベンジャーズ　ドゥームズデイ」超豪華ワールドプレミアに最強ヒーロー＆製作陣が一堂にアッセンブル！",
-      "source": "映画.com",
-      "date": "2026-12-16",
-      "url": "https://eiga.com/news/20261216/15/"
-    },
-    {
-      "title": "「アベンジャーズ」撮影直前にイアン・マッケランが共演者に質問「このシーン、何が起きているかわかる？」",
-      "source": "映画.com",
-      "date": "2026-12-16",
-      "url": "https://eiga.com/news/20261216/6/"
-    },
-    {
-      "title": "ウォルター・サレス監督の不朽の名作「セントラル・ステーション 4Kリマスター版」ポスタービジュアル＆本予告＆場面写真公開",
-      "source": "映画.com",
-      "date": "2026-12-16",
-      "url": "https://eiga.com/news/20261216/4/"
-    },
-    {
-      "title": "ジェラードン、蛙亭など豪華芸⼈20組のお笑い番組「ザ・コメデュアル３」12⽉30⽇配信　出演芸人のコメントが到着！",
-      "source": "映画.com",
-      "date": "2026-12-16",
-      "url": "https://eiga.com/news/20261216/12/"
-    },
-    {
-      "title": "理性的な姉と、情熱的な妹の愛の行方――ジェーン・オースティンの傑作が再映画化！「分別と多感」4月16日公開",
-      "source": "映画.com",
-      "date": "2026-12-15",
-      "url": "https://eiga.com/news/20261216/2/"
-    },
-    {
-      "title": "日向坂46の四期生全員が出演「ゼンブ・オブ・ワールド」本予告公開！風間俊介、八嶋智人、井内悠陽、山本佳志（SHOW-WA）が出演決定",
-      "source": "映画.com",
-      "date": "2026-12-15",
-      "url": "https://eiga.com/news/20261216/8/"
-    },
-    {
-      "title": "新たな極限の恐怖…マイク・フラナガン×スカーレット・ヨハンソン「エクソシスト 殉教者たち」5月7日公開【動画あり】",
-      "source": "映画.com",
-      "date": "2026-12-15",
-      "url": "https://eiga.com/news/20261216/3/"
-    },
-    {
-      "title": "桐谷健太と佐野玲於のコンビが再集結「インフォーマ最終章　幻影遊戯」2月10日から配信【特報映像】",
-      "source": "映画.com",
-      "date": "2026-12-15",
-      "url": "https://eiga.com/news/20261216/1/"
     }
   ],
   "bd_releases": [],
