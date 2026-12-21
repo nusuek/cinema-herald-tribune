@@ -1,26 +1,86 @@
 {
-  "generated_at": "2026-12-21T00:48:04.414386",
+  "generated_at": "2026-12-21T06:31:59.391145",
   "top_stories": [
     {
-      "title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
+      "title": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
       "source": "Variety",
       "date": "2026-12-21",
-      "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/"
+      "url": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/"
     },
     {
-      "title": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
+      "title": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
       "source": "Variety",
-      "date": "2026-12-20",
-      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/"
+      "date": "2026-12-21",
+      "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/"
     },
     {
-      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+      "title": "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
       "source": "Variety",
-      "date": "2026-12-20",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/"
+      "date": "2026-12-21",
+      "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/"
     }
   ],
   "new_releases": [
+    {
+      "title": "「デューン　砂の惑星 PART3」、中国で先行上映が中止に",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/18/"
+    },
+    {
+      "title": "映画「VIVANT」観客動員839万人、興収130億円突破！　歴代邦画実写第3位に浮上",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/21/"
+    },
+    {
+      "title": "「アベンジャーズ　ドゥームズデイ」と「デューン」、全米の週末興行で史上最高を記録",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/17/"
+    },
+    {
+      "title": "「VIVANT」が首位！「アベンジャーズ　ドゥームズデイ」「薬屋のひとりごと」などが上位にジャンプアップ【映画.comアクセスランキング】",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/15/"
+    },
+    {
+      "title": "梅原裕一郎が“声優の王”を堂々宣言！ アニメ「ツイステ」新章配信直前イベントで坂泰斗、市川蒼、ファイルーズあい、杉山紀彰が魅力を熱弁",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/13/"
+    },
+    {
+      "title": "岡田将生×宮藤官九郎のクライムサスペンス「末端」超特報映像が初公開",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/16/"
+    },
+    {
+      "title": "余貴美子×池田暁監督「妖怪、化物をひろう」オダギリジョークランクアップシーンのメイキング映像公開",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/9/"
+    },
+    {
+      "title": "「ジュマンジ」最新作はシリーズ最後、ドウェイン・ジョンソンとケビン・ハートが明言",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/10/"
+    },
+    {
+      "title": "サム・ライミ監督、アンソニー・ホプキンス主演の名作サスペンス「マジック」をリメイク",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/8/"
+    },
+    {
+      "title": "柳楽優弥×松村北斗「九条の大罪」地上波初放送決定！年始にTBSで3夜連続の一挙放送【新作映画公開記念】",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/7/"
+    },
     {
       "title": "「ジャンプTOON」連載「ラスボス少女アカリ」青山吉能主演でTVアニメ化決定　制作はライデンフィルム",
       "source": "映画.com",
@@ -116,66 +176,6 @@
       "source": "映画.com",
       "date": "2026-12-20",
       "url": "https://eiga.com/news/20261220/8/"
-    },
-    {
-      "title": "ヨーロッパ映画、公開本数は過去10年で最多なのに観客は減少",
-      "source": "映画.com",
-      "date": "2026-12-20",
-      "url": "https://eiga.com/news/20261220/7/"
-    },
-    {
-      "title": "“ヒロアカ”完全新作アニメ映画製作決定！製作総指揮は原作者・堀越耕平　描かれるのは「OFAが、残り火が、デクの中から完全に消えた瞬間」",
-      "source": "映画.com",
-      "date": "2026-12-20",
-      "url": "https://eiga.com/news/20261220/13/"
-    },
-    {
-      "title": "【本日放送】漫才頂上決戦「M-1グランプリ」　熱き戦いを盛り上げる映画音楽",
-      "source": "映画.com",
-      "date": "2026-12-20",
-      "url": "https://eiga.com/news/20261220/5/"
-    },
-    {
-      "title": "「7人の眠り姫」主人公・アレク役に熊谷俊輝　7人の姫が目を覚ます超ティザービジュアル公開",
-      "source": "映画.com",
-      "date": "2026-12-20",
-      "url": "https://eiga.com/news/20261220/4/"
-    },
-    {
-      "title": "トム・ホランド主演のフレッド・アステア伝記映画が撮影延期",
-      "source": "映画.com",
-      "date": "2026-12-20",
-      "url": "https://eiga.com/news/20261220/3/"
-    },
-    {
-      "title": "「ポールプリンセス!!」新作映像「Croix du Nord」新キービジュアル＆本予告が公開　新キャラ役に野口瑠璃子",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261220/2/"
-    },
-    {
-      "title": "「アベンジャーズ　ドゥームズデイ」洋画史上最高の“金曜初日興収”を記録！「エンドゲーム」「トイ・ストーリー5」を上回る",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261220/12/"
-    },
-    {
-      "title": "丸山隆平×沢尻エリカ「二人じゃなければ成立しなかった」手錠でつながれた信頼【「薔薇の鎖」インタビュー】",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261220/1/"
-    },
-    {
-      "title": "年末年始にイッキ見したい映画シリーズは？　映画.comメンバーがおすすめ作品を紹介【YouTube番組第7回配信開始】",
-      "source": "映画.com",
-      "date": "2026-12-18",
-      "url": "https://eiga.com/news/20261218/27/"
-    },
-    {
-      "title": "「カグラバチ」27年4月3日から放送決定！　ABEMAでは無料で地上波同時・世界最速放送",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261219/10/"
     }
   ],
   "bd_releases": [],
