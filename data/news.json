@@ -1,26 +1,56 @@
 {
-  "generated_at": "2026-12-20T21:08:26.866428",
+  "generated_at": "2026-12-21T00:48:04.414386",
   "top_stories": [
     {
-      "title": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
+      "title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
       "source": "Variety",
-      "date": "2026-12-20",
-      "url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/"
+      "date": "2026-12-21",
+      "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/"
     },
     {
-      "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
+      "title": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
       "source": "Variety",
       "date": "2026-12-20",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/"
+      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/"
     },
     {
-      "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
+      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
       "source": "Variety",
       "date": "2026-12-20",
-      "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/"
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/"
     }
   ],
   "new_releases": [
+    {
+      "title": "「ジャンプTOON」連載「ラスボス少女アカリ」青山吉能主演でTVアニメ化決定　制作はライデンフィルム",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/6/"
+    },
+    {
+      "title": "アニメ「新こち亀」27年4月放送開始、OP主題歌はALI　新たにアニメ化される3エピソードの先行カット披露",
+      "source": "映画.com",
+      "date": "2026-12-21",
+      "url": "https://eiga.com/news/20261221/5/"
+    },
+    {
+      "title": "「バイオハザード」のアニメーション短編集が始動　MAPPA、WIT STUDIO、オレンジなどが参加",
+      "source": "映画.com",
+      "date": "2026-12-20",
+      "url": "https://eiga.com/news/20261221/4/"
+    },
+    {
+      "title": "【TVアニメ30周年記念】「みどりのマキバオー」新作アニメの制作が決定、27年春公開予定",
+      "source": "映画.com",
+      "date": "2026-12-20",
+      "url": "https://eiga.com/news/20261221/3/"
+    },
+    {
+      "title": "「劇場版ハイキュー!! VS 小さな巨人」ティザービジュアル公開　烏野VS鴎台、激突の瞬間を活写",
+      "source": "映画.com",
+      "date": "2026-12-20",
+      "url": "https://eiga.com/news/20261221/1/"
+    },
     {
       "title": "ムロツヨシ×稲葉浩志！ 「アンガー0 怒曜ワイド劇場」主題歌に書き下ろし曲「MAD」　キービジュアル公開＆Netflix世界配信も決定",
       "source": "映画.com",
@@ -146,42 +176,6 @@
       "source": "映画.com",
       "date": "2026-12-19",
       "url": "https://eiga.com/news/20261219/10/"
-    },
-    {
-      "title": "7歳から60年以上追い続けた英ドキュメンタリー、最終作が米国で劇場公開へ",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261219/17/"
-    },
-    {
-      "title": "「乃木坂46」賀喜遥香×遠藤さくら×筒井あやめ×中西アルノ×井上和、実写版「SHIROBAKO」に出演！アニメ業界で奮闘する5人のメインキャラに",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261219/16/"
-    },
-    {
-      "title": "「Maiden Blood」27年4月放送開始　追加キャストに木野日菜、小清水亜美、三宅健太　PVも公開",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261219/15/"
-    },
-    {
-      "title": "「パイレーツ・オブ・カリビアン」のゴア・バービンスキー監督、「セイント」をリブート",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261219/14/"
-    },
-    {
-      "title": "【入場特典リスト 12月最新版】「映画ちいかわ」ついに新アイテム登場　「ゴジラ－0.0」「ビリーと魔法のはじまり」も新特典",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261219/13/"
-    },
-    {
-      "title": "「スピリットサークル」初回放送は3時間スペシャル、1～7話を一挙オンエア　峯田大夢、阿澄佳奈らの出演も決定",
-      "source": "映画.com",
-      "date": "2026-12-19",
-      "url": "https://eiga.com/news/20261219/12/"
     }
   ],
   "bd_releases": [],
