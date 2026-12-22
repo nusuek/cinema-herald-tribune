@@ -1,26 +1,86 @@
 {
-  "generated_at": "2026-12-22T04:32:14.897313",
+  "generated_at": "2026-12-22T12:13:05.969768",
   "top_stories": [
     {
-      "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+      "title": "‘The Bend in the River’ Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance",
       "source": "Variety",
       "date": "2026-12-22",
-      "url": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/"
+      "url": "https://variety.com/2026/film/news/the-bend-in-the-river-review-1236982359/"
     },
     {
-      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+      "title": "European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges",
       "source": "Variety",
       "date": "2026-12-22",
-      "url": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/"
+      "url": "https://variety.com/2026/film/global/vue-bid-box-office-surges-1236982402/"
     },
     {
-      "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+      "title": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
       "source": "Variety",
       "date": "2026-12-22",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/"
+      "url": "https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339/"
     }
   ],
   "new_releases": [
+    {
+      "title": "永瀬廉の繊細な演技を阿部寛が絶賛「ハッピーリスト」新場面写真が公開！",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/26/"
+    },
+    {
+      "title": "少年少女が“音”を通じて共鳴――「キミノオト」アザー予告公開　紀里谷和明、大友啓史らがコメント発表",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/28/"
+    },
+    {
+      "title": "大泉洋と白石和彌監督が福岡＆大阪へ「BYE BYE LOVE 探偵はBARにいる」パワフルかつユーモアたっぷりにファンを魅了【イベントレポート】",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/47/"
+    },
+    {
+      "title": "東宝グループがキッザニア東京に「映画会社」パビリオンを出展　2027年春オープン",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/25/"
+    },
+    {
+      "title": "「アベンジャーズ　ドゥームズデイ」、国内週末興行ランキングで「エンドゲーム」超え！　MCU史上最高のスタートを切る",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/24/"
+    },
+    {
+      "title": "国立映画アーカイブ特集上映「生誕100年 映画監督 森﨑東」開催！ 35プログラム（37作品）を編成し唯一無二の作家像を再検証",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/20/"
+    },
+    {
+      "title": "ケイト・ブランシェット×ペネロペ・クルス、「キャロル」監督の新作で共演へ",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/19/"
+    },
+    {
+      "title": "「映画ちいかわ」入場特典第13～17弾が明らかに！コマフィルム、アクリルスタンド、新たなチャームミニフィギュアを配布",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/35/"
+    },
+    {
+      "title": "「ダンダダン」第3期、27年7月放送開始　監督・キャラデザが変更　小原好美がバモラ役、小林ゆうがカシマレイコ役",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/18/"
+    },
+    {
+      "title": "「ガンダムSEED FREEDOM ZERO」27年1月15日からIMAX版同時公開　IMAXビジュアル、入場特典が発表",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/17/"
+    },
     {
       "title": "絵画を「観る」という体験──エドワード・ホッパーの13枚の絵画を実写で再現した映画「シャーリーの瞳」4月17日公開決定",
       "source": "映画.com",
@@ -110,60 +170,6 @@
       "source": "映画.com",
       "date": "2026-12-21",
       "url": "https://eiga.com/news/20261221/28/"
-    },
-    {
-      "title": "「SPY×FAMILY」劇場版第2弾は27年冬に公開、原作者が完全監修のオリジナルストーリー　TVアニメ第4期は27年10月放送",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/27/"
-    },
-    {
-      "title": "「劇場版ハイキュー!! VS 小さな巨人」27年6月4日に公開決定、ティザーPV披露　「バケモノたちの行くところ」新情報も",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/26/"
-    },
-    {
-      "title": "「ダンダダン」劇場アニメが28年公開決定　人気エピソード「ズマ編」を映像化",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/24/"
-    },
-    {
-      "title": "入野自由、内田真礼ら「デューン　砂の惑星 PART3」豪華声優陣が“サンドワーム”ケーキでシリーズ完結をお祝い",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/29/"
-    },
-    {
-      "title": "「アベンジャーズ　ドゥームズデイ」初登場1位！新作は「デューン 砂の惑星 PART3」「人生を変えたコント」がランクイン【国内映画ランキング】",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/23/"
-    },
-    {
-      "title": "「アベンジャーズ」最新作が北米歴代最高のオープニング興収で首位！　「デューン」第3作と史上最大の週末に【全米映画ランキング】",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/22/"
-    },
-    {
-      "title": "スカーレット・ヨハンソン、「ザ・バットマン」続編でロバート・パティンソンと念願の共演",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/20/"
-    },
-    {
-      "title": "「デューン　砂の惑星 PART3」、中国で先行上映が中止に",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/18/"
-    },
-    {
-      "title": "ビルヌーブ監督、「デューン」完結編に「AIは使っていない」",
-      "source": "映画.com",
-      "date": "2026-12-21",
-      "url": "https://eiga.com/news/20261221/19/"
     }
   ],
   "bd_releases": [],
