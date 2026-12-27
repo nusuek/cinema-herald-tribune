@@ -1,26 +1,38 @@
 {
-  "generated_at": "2026-12-27T09:50:50.828217",
+  "generated_at": "2026-12-27T16:42:08.338739",
   "top_stories": [
     {
-      "title": "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+      "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
       "source": "Variety",
       "date": "2026-12-27",
-      "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/"
+      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
     },
     {
-      "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+      "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
       "source": "Variety",
       "date": "2026-12-27",
-      "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/"
+      "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/"
     },
     {
-      "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+      "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
       "source": "Variety",
-      "date": "2026-12-26",
-      "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/"
+      "date": "2026-12-27",
+      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
     }
   ],
   "new_releases": [
+    {
+      "title": "俳優の“呼吸”をすくい取る　山戸結希監督×風間太樹監督が明かす演出論【「ママがもうこの世界にいなくても」×「余命一年、男をかう」：初対談第2回】",
+      "source": "映画.com",
+      "date": "2026-12-22",
+      "url": "https://eiga.com/news/20261222/14/"
+    },
+    {
+      "title": "英国の映画館、コロナ禍前の水準に回復　支えたのは若い観客",
+      "source": "映画.com",
+      "date": "2026-12-27",
+      "url": "https://eiga.com/news/20261227/13/"
+    },
     {
       "title": "日本ホラー映画大賞って知ってる？新世代の監督たちを輩出するホラー特化のフィルムコンペティション【大賞受賞作品まとめ】",
       "source": "映画.com",
@@ -164,18 +176,6 @@
       "source": "映画.com",
       "date": "2026-12-25",
       "url": "https://eiga.com/news/20261226/3/"
-    },
-    {
-      "title": "人気声優・内田真礼が本予告ナレーションを担当！「恋のあと、午前7時の朝食会」メインビジュアルと本予告映像解禁",
-      "source": "映画.com",
-      "date": "2026-12-25",
-      "url": "https://eiga.com/news/20261226/2/"
-    },
-    {
-      "title": "「アベンジャーズ　ドゥームズデイ」国内興収20億円突破！　MCUの歴史を支えるレジェンド俳優たちの特別鼎談映像を披露",
-      "source": "映画.com",
-      "date": "2026-12-25",
-      "url": "https://eiga.com/news/20261225/25/"
     }
   ],
   "bd_releases": [],
