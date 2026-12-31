@@ -1,26 +1,44 @@
 {
-  "generated_at": "2026-12-31T07:29:48.658099",
+  "generated_at": "2026-12-31T15:49:50.360824",
   "top_stories": [
     {
-      "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+      "title": "Remembering Celebrities Who Died in 2026",
       "source": "Variety",
       "date": "2026-12-31",
-      "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/"
+      "url": "https://variety.com/2026/film/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-1236985394/"
     },
     {
-      "title": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
+      "title": "‘Pegasus 3’ Leads 2026 China Box Office as Market Falls by a Third Without a ‘Ne Zha 2’-Sized Hit",
       "source": "Variety",
       "date": "2026-12-31",
-      "url": "https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/"
+      "url": "https://variety.com/2026/film/box-office/china-box-office-2026-pegasus-3-tops-chart-market-falls-34-percent-1236986860/"
     },
     {
-      "title": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+      "title": "‘The King’s Warden,’ ‘The Odyssey’ Lead 2026 Korea Box Office Rebound",
       "source": "Variety",
       "date": "2026-12-31",
-      "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
+      "url": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/"
     }
   ],
   "new_releases": [
+    {
+      "title": "ジェラルド・バトラー「ジョンはスーパーヒーローじゃない」　“普通の男”が家族と挑む「グリーンランド」続編を語る【独占インタビュー】",
+      "source": "映画.com",
+      "date": "2026-12-31",
+      "url": "https://eiga.com/news/20261231/13/"
+    },
+    {
+      "title": "ヨン・サンホ×清水崇、ホラーの名匠が語り合う「ゾンビ映画は、時代に潜む恐怖を形にするもの」【「コロニー　群体」特別対談】",
+      "source": "映画.com",
+      "date": "2026-12-31",
+      "url": "https://eiga.com/news/20261231/11/"
+    },
+    {
+      "title": "【世界の映画館めぐり】インド・デリー　寿司バー併設、高級ホテルのようなゴージャスなシアターPVR Director's Cut",
+      "source": "映画.com",
+      "date": "2026-12-31",
+      "url": "https://eiga.com/news/20261231/10/"
+    },
     {
       "title": "2026年のハリウッドを揺るがしたAI関連10大ニュース　ブラピとトム・クルーズの格闘動画からAI俳優の映画初主演まで",
       "source": "映画.com",
@@ -158,42 +176,6 @@
       "source": "映画.com",
       "date": "2026-12-30",
       "url": "https://eiga.com/news/20261230/3/"
-    },
-    {
-      "title": "2026年のハリウッドを象徴する26の出来事",
-      "source": "映画.com",
-      "date": "2026-12-29",
-      "url": "https://eiga.com/news/20261230/2/"
-    },
-    {
-      "title": "マツコ・デラックス×井筒和幸監督“禁断の対談”が実現！　映画「国境」にはマツコのために撮影されたシーンがあった!?",
-      "source": "映画.com",
-      "date": "2026-12-28",
-      "url": "https://eiga.com/news/20261228/12/"
-    },
-    {
-      "title": "柳楽優弥主演「RYUJI 竜二」Prime Videoにて12月30日より最速レンタル・購入配信！",
-      "source": "映画.com",
-      "date": "2026-12-29",
-      "url": "https://eiga.com/news/20261230/1/"
-    },
-    {
-      "title": "米業界紙が選ぶ2026年のベストホラー映画16本　「NEW GROUP」「8番出口」がランクイン",
-      "source": "映画.com",
-      "date": "2026-12-29",
-      "url": "https://eiga.com/news/20261229/14/"
-    },
-    {
-      "title": "リーアム・ニーソン、「96時間」の物語は「語り尽くした」",
-      "source": "映画.com",
-      "date": "2026-12-29",
-      "url": "https://eiga.com/news/20261229/13/"
-    },
-    {
-      "title": "【公開10周年】なぜ、いまも「ローグ・ワン　スター・ウォーズ・ストーリー」がシリーズ最高傑作なのか？",
-      "source": "映画.com",
-      "date": "2026-12-29",
-      "url": "https://eiga.com/news/20261229/12/"
     }
   ],
   "bd_releases": [],
