@@ -1,6 +1,12 @@
 {
-  "generated_at": "2027-01-02T07:17:16.957195",
+  "generated_at": "2027-01-02T14:53:14.209567",
   "top_stories": [
+    {
+      "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "source": "Variety",
+      "date": "2027-01-02",
+      "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/"
+    },
     {
       "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
       "source": "Variety",
@@ -12,15 +18,39 @@
       "source": "Variety",
       "date": "2027-01-01",
       "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/"
-    },
-    {
-      "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
-      "source": "Variety",
-      "date": "2027-01-01",
-      "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/"
     }
   ],
   "new_releases": [
+    {
+      "title": "ペドロ・アルモドバル最新作、ふたりの映画監督の物語「自己流フィクション」4月9日公開",
+      "source": "映画.com",
+      "date": "2027-01-02",
+      "url": "https://eiga.com/news/20270102/14/"
+    },
+    {
+      "title": "劇場版「メダリスト」本予告披露、主題歌はキタニタツヤ　入場特典第1弾は原作者描き下ろし漫画収録の小冊子",
+      "source": "映画.com",
+      "date": "2027-01-02",
+      "url": "https://eiga.com/news/20270102/13/"
+    },
+    {
+      "title": "亡くなったランス・ヘンリクセンさん、「エイリアン2」ビショップ役で存在感【声優としても活躍】",
+      "source": "映画.com",
+      "date": "2027-01-02",
+      "url": "https://eiga.com/news/20270102/11/"
+    },
+    {
+      "title": "「ラストエンペラー」シネマコンサート、2027年4月に全国4都市で開催",
+      "source": "映画.com",
+      "date": "2027-01-02",
+      "url": "https://eiga.com/news/20270102/10/"
+    },
+    {
+      "title": "いま、なぜ「蜘蛛女のキス」なのか？　ミュージカル映画の名匠ビル・コンドン監督が語る思いと舞台裏【インタビュー】",
+      "source": "映画.com",
+      "date": "2027-01-02",
+      "url": "https://eiga.com/news/20270102/12/"
+    },
     {
       "title": "【2026年・最終話まで“完走”したアニメランキング】みんなが一番夢中になった作品は？　「フリーレン」「薬屋」など話題作総ざらい",
       "source": "映画.com",
@@ -140,36 +170,6 @@
       "source": "映画.com",
       "date": "2026-12-31",
       "url": "https://eiga.com/news/20261231/13/"
-    },
-    {
-      "title": "ヨン・サンホ×清水崇、ホラーの名匠が語り合う「ゾンビ映画は、時代に潜む恐怖を形にするもの」【「コロニー　群体」特別対談】",
-      "source": "映画.com",
-      "date": "2026-12-31",
-      "url": "https://eiga.com/news/20261231/11/"
-    },
-    {
-      "title": "【世界の映画館めぐり】インド・デリー　寿司バー併設、高級ホテルのようなゴージャスなシアターPVR Director's Cut",
-      "source": "映画.com",
-      "date": "2026-12-31",
-      "url": "https://eiga.com/news/20261231/10/"
-    },
-    {
-      "title": "2026年のハリウッドを揺るがしたAI関連10大ニュース　ブラピとトム・クルーズの格闘動画からAI俳優の映画初主演まで",
-      "source": "映画.com",
-      "date": "2026-12-31",
-      "url": "https://eiga.com/news/20261231/9/"
-    },
-    {
-      "title": "北米の映画興収が7年ぶりに100億ドルを突破、映画館の常連客も増加",
-      "source": "映画.com",
-      "date": "2026-12-31",
-      "url": "https://eiga.com/news/20261231/8/"
-    },
-    {
-      "title": "米ハリウッド・リポーターが選ぶ2026年の名演技25、岡本多緒も選出",
-      "source": "映画.com",
-      "date": "2026-12-31",
-      "url": "https://eiga.com/news/20261231/7/"
     }
   ],
   "bd_releases": [],
